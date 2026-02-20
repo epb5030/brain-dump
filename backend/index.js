@@ -17,6 +17,9 @@ app.use(cors());
 app.use(express.json());
 app.use(morgan('dev'));
 
+// Serve the frontend build dynamically
+app.use(express.static(path.join(__dirname, '../frontend/dist')));
+
 app.post('/api/capture', (req, res) => {
     try {
         const { title, thought, tags, urgency } = req.body;
@@ -33,8 +36,8 @@ app.post('/api/capture', (req, res) => {
         const filePath = path.join(OBSIDIAN_VAULT_PATH, filename);
 
         // Format tags array to YAML format
-        const formattedTags = Array.isArray(tags) && tags.length > 0 
-            ? '\n  - ' + tags.join('\n  - ') 
+        const formattedTags = Array.isArray(tags) && tags.length > 0
+            ? '\n  - ' + tags.join('\n  - ')
             : '\n  - default-idea';
 
         // Construct the beautifully formatted Markdown with YAML frontmatter
