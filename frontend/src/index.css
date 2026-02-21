@@ -270,3 +270,60 @@ textarea {
     opacity: 1;
   }
 }
+/* File Drop Zone Styles */
+.file-drop-zone {
+  border: 2px dashed var(--glass-border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.2);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 0.5rem;
+}
+
+.file-drop-zone:hover, .file-drop-zone.dragging {
+  border-color: var(--accent-cyan);
+  background: rgba(0, 240, 255, 0.05);
+  color: var(--text-primary);
+}
+
+.file-preview-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.file-badge {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 0.25rem 0.5rem 0.25rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  border: 1px solid var(--glass-border);
+}
+
+.file-name {
+  max-width: 150px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.file-remove {
+  background: none;
+  border: none;
+  color: #ff4757;
+  font-size: 1.25rem;
+  line-height: 1;
+  padding: 0 0 0 0.5rem;
+  cursor: pointer;
+  outline: none;
+}
+
+.file-remove:hover {
+  color: #ff6b81;
+}
