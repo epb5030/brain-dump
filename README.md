@@ -2,7 +2,7 @@
 
 A frictionless, always-available quick capture application designed to get ideas out of your head immediately and straight into your Obsidian knowledge vault.
 
-![Brain Dump Preview](screenshot-placeholder.png) <!-- Update with actual screenshot later -->
+![Brain Dump Preview](preview.png)
 
 Brain Dump consists of three unified pieces:
 1. **Frontend (React)**: A sleek, modern glassmorphism UI that accepts title, thought, tags, urgency, and file attachments (drag & drop).
